@@ -1,0 +1,5 @@
+* @allianze-media/engineering
+
+/src/data/ @allianze-media/content
+/src/styles/ @allianze-media/design
+/docs/ @allianze-media/engineering
